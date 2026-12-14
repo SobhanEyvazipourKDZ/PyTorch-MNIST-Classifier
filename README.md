@@ -27,17 +27,25 @@ A simple neural network built with PyTorch to classify handwritten digits from t
 ## How to run the project
 
 1. Clone the repository:
+   ```bash
    git clone https://github.com/SobhanEyvazipourKDZ/PyTorch-MNIST-Classifier
    cd PyTorch-MNIST-Classifier
+   ```
 
 2. Install the dependencies:
+   ```bash
    pip install -r requirements.txt
+   ```
 
 3. Run the training script:
+   ```bash
    python train.py
+   ```
 
 4. (Optional) To see a sample image from the dataset:
+   ```bash
    python datavisualised.py
+   ```
 
 ---
 
