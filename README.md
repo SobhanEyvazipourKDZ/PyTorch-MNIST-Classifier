@@ -84,3 +84,9 @@ I focused on learning the core concepts:
 - matplotlib
 - seaborn
 - scikit-learn
+
+## Author
+
+**Sobhan Eyvazipour**
+
+- GitHub: [SobhanEyvazipourKDZ](https://github.com/SobhanEyvazipourKDZ)
